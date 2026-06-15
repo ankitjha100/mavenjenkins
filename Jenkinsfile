@@ -23,6 +23,6 @@ post{
 success{
 echo 'Build Successful'
 }
-fail{
+failure{
 echo 'Build failed'
 }}}
